@@ -1,6 +1,6 @@
 # Basic Concepts
 
-![Admin-panel](http://markpurser.co.uk/laravel-crudkit-docs/laravel-crudkit-admin-panel.png)
+![Admin-panel](http://markpurser.co.uk/laravel-crudkit-docs/admin-panel.png)
 
 *laravel-crudkit* is a frontend to your SQL database. In a similar vein to most CRUD tools, the user can view, create, update and delete database records. It is designed for editing the data without the need for administration of the underlying database.
 - Great presentation using the AdminLTE template.
@@ -39,7 +39,7 @@ As you've probably realised, customisation is a primary design focus of *laravel
 
 ## Many-to-many
 
-![Many-to-many](http://markpurser.co.uk/laravel-crudkit-docs/laravel-crudkit-manytomany.png)
+![Many-to-many](http://markpurser.co.uk/laravel-crudkit-docs/many-to-many.png)
 
 Many-to-many relationships are defined in an intuitive way and are easy to set up; many-to-one's are very similar. Firstly you need a link table. As usual it contains two foreign keys; the first one constrained to the primary key of the master table and the second to the primary key of the relation table. You don't need to define the link table using a table descriptor but it does need to be present in the database.
 

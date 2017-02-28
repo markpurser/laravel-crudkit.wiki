@@ -1,4 +1,4 @@
 - Unit tests
 - Link tables do not support attributes
 - Editable drop downs only work when adding items
-- Not tested with PostgresSQL or SQL Server
+- Not tested with Postgres or SQL Server
